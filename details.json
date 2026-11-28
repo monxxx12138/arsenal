@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T14:10:20.824Z",
+ "generatedAt": "2026-11-28T19:58:27.758Z",
  "source": "fotmob",
  "arsenal": {
   "squad": [
@@ -676,6 +676,16 @@
    },
    "opponentForm": [
     {
+     "utc": "2026-11-28T15:00:00.000Z",
+     "comp": "Premier League",
+     "home": "Man United",
+     "away": "Brentford",
+     "opp": "Man United",
+     "gf": 4,
+     "ga": 0,
+     "result": "W"
+    },
+    {
      "utc": "2026-11-23T20:00:00.000Z",
      "comp": "Premier League",
      "home": "Brentford",
@@ -714,16 +724,6 @@
      "gf": 2,
      "ga": 3,
      "result": "L"
-    },
-    {
-     "utc": "2026-10-25T14:00:00.000Z",
-     "comp": "Premier League",
-     "home": "Hull",
-     "away": "Brentford",
-     "opp": "Hull",
-     "gf": 1,
-     "ga": 1,
-     "result": "D"
     }
    ]
   },
@@ -1175,6 +1175,16 @@
    "lineup": null,
    "opponentForm": [
     {
+     "utc": "2026-11-28T15:00:00.000Z",
+     "comp": "Premier League",
+     "home": "Man United",
+     "away": "Brentford",
+     "opp": "Brentford",
+     "gf": 0,
+     "ga": 4,
+     "result": "L"
+    },
+    {
      "utc": "2026-11-25T20:00:00.000Z",
      "comp": "Champions League",
      "home": "Sporting CP",
@@ -1213,16 +1223,6 @@
      "gf": 3,
      "ga": 2,
      "result": "W"
-    },
-    {
-     "utc": "2026-10-31T12:30:00.000Z",
-     "comp": "Premier League",
-     "home": "Chelsea",
-     "away": "Man United",
-     "opp": "Chelsea",
-     "gf": 0,
-     "ga": 2,
-     "result": "L"
     }
    ]
   }
