@@ -1,7 +1,7 @@
 {
  "team": "Arsenal",
  "season": "2026-2027",
- "generatedAt": "2026-11-29T14:12:05.084Z",
+ "generatedAt": "2026-11-29T19:59:58.316Z",
  "source": "https://ics.fixtur.es/v2/arsenal.ics",
  "count": 52,
  "matches": [
@@ -255,8 +255,8 @@
    "compOrder": 1,
    "home": true,
    "opponent": "Manchester City",
-   "gf": null,
-   "ga": null
+   "gf": 2,
+   "ga": 2
   },
   {
    "id": "2026-12-02-23",
