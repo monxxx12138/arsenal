@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T08:20:40.614Z",
+ "generatedAt": "2026-11-29T14:12:21.776Z",
  "source": "fotmob",
  "arsenal": {
   "squad": [
@@ -573,6 +573,11 @@
       }
      ],
      "unavailable": [
+      {
+       "name": "Yehor Yarmoliuk",
+       "type": "injury",
+       "back": "Doubtful"
+      },
       {
        "name": "Aaron Hickey",
        "type": "injury",
