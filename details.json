@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T19:58:27.758Z",
+ "generatedAt": "2026-11-29T02:18:45.555Z",
  "source": "fotmob",
  "arsenal": {
   "squad": [
@@ -574,11 +574,6 @@
      ],
      "unavailable": [
       {
-       "name": "Joshua Dasilva",
-       "type": "injury",
-       "back": "Late November 2026"
-      },
-      {
        "name": "Aaron Hickey",
        "type": "injury",
        "back": "Late December 2026"
@@ -903,6 +898,16 @@
    "lineup": null,
    "opponentForm": [
     {
+     "utc": "2026-11-28T20:00:00.000Z",
+     "comp": "LaLiga",
+     "home": "Real Madrid",
+     "away": "Deportivo Alavés",
+     "opp": "Deportivo Alavés",
+     "gf": 1,
+     "ga": 2,
+     "result": "L"
+    },
+    {
      "utc": "2026-11-24T20:00:00.000Z",
      "comp": "Champions League",
      "home": "Real Madrid",
@@ -940,16 +945,6 @@
      "opp": "AEK Athens",
      "gf": 3,
      "ga": 2,
-     "result": "W"
-    },
-    {
-     "utc": "2026-11-01T15:15:00.000Z",
-     "comp": "LaLiga",
-     "home": "Racing Santander",
-     "away": "Real Madrid",
-     "opp": "Racing Santander",
-     "gf": 3,
-     "ga": 0,
      "result": "W"
     }
    ]
