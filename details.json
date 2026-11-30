@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T20:00:08.751Z",
+ "generatedAt": "2026-11-30T02:26:40.610Z",
  "source": "fotmob",
  "arsenal": {
   "squad": [
@@ -257,7 +257,7 @@
     }
    ],
    "lineup": {
-    "type": "lastStarting11",
+    "type": "predicted",
     "home": {
      "name": "Brentford",
      "formation": "4-2-3-1",
@@ -304,20 +304,20 @@
        "shirt": 19
       },
       {
-       "name": "Callum Wilson",
-       "shirt": 13
+       "name": "Kevin Schade",
+       "shirt": 7
       }
      ],
      "unavailable": [
       {
-       "name": "Callum Wilson",
+       "name": "Yehor Yarmoliuk",
        "type": "injury",
        "back": "Doubtful"
       },
       {
-       "name": "Yehor Yarmoliuk",
+       "name": "Antoni Milambo",
        "type": "injury",
-       "back": "Doubtful"
+       "back": "Back in training"
       },
       {
        "name": "Aaron Hickey",
@@ -335,9 +335,9 @@
        "back": "Late November 2026"
       },
       {
-       "name": "Antoni Milambo",
+       "name": "Callum Wilson",
        "type": "injury",
-       "back": "Back in training"
+       "back": "Doubtful"
       },
       {
        "name": "Igor Thiago",
@@ -352,12 +352,12 @@
      "coach": "Mikel Arteta",
      "starters": [
       {
-       "name": "Kepa Arrizabalaga",
-       "shirt": 13
+       "name": "David Raya",
+       "shirt": 1
       },
       {
-       "name": "Ben White",
-       "shirt": 4
+       "name": "Jurriën Timber",
+       "shirt": 12
       },
       {
        "name": "Ezri Konsa",
@@ -368,16 +368,16 @@
        "shirt": 6
       },
       {
-       "name": "Piero Hincapié",
-       "shirt": 5
+       "name": "Riccardo Calafiori",
+       "shirt": 33
       },
       {
-       "name": "Declan Rice",
-       "shirt": 41
+       "name": "Mikel Merino",
+       "shirt": 23
       },
       {
-       "name": "Myles Lewis-Skelly",
-       "shirt": 49
+       "name": "Bruno Guimarães",
+       "shirt": 39
       },
       {
        "name": "Noni Madueke",
@@ -392,18 +392,13 @@
        "shirt": 17
       },
       {
-       "name": "Viktor Gyökeres",
-       "shirt": 14
+       "name": "Kai Havertz",
+       "shirt": 29
       }
      ],
      "unavailable": [
       {
        "name": "Declan Rice",
-       "type": "injury",
-       "back": "Doubtful"
-      },
-      {
-       "name": "David Raya",
        "type": "injury",
        "back": "Doubtful"
       },
