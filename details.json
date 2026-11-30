@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T08:53:15.112Z",
+ "generatedAt": "2026-11-30T14:34:34.790Z",
  "source": "fotmob",
  "arsenal": {
   "squad": [
@@ -397,6 +397,11 @@
       }
      ],
      "unavailable": [
+      {
+       "name": "Mikel Arteta",
+       "type": "suspension",
+       "back": "Early December 2026"
+      },
       {
        "name": "Declan Rice",
        "type": "injury",
